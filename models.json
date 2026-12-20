@@ -490,5 +490,65 @@
     ],
     "effort": "high",
     "max_tokens": 64000
+  },
+  "gpt-6.2-sol": {
+    "enabled": false,
+    "model": "openai/gpt-6.2-sol",
+    "provider_order": ["openai"],
+    "effort": "high",
+    "sampling": {"seed": 7}
+  },
+  "gemini-4-neon": {
+    "enabled": false,
+    "model": "google/gemini-4-neon",
+    "provider_order": ["google-vertex/global"],
+    "effort": "high",
+    "max_tokens": 64000,
+    "sampling": {"seed": 7}
+  },
+  "gemini-helium": {
+    "enabled": false,
+    "model": "google/gemini-helium",
+    "provider_order": ["google-vertex/global"],
+    "effort": "high",
+    "max_tokens": 64000,
+    "sampling": {"seed": 7}
+  },
+  "glm-5.4": {
+    "enabled": false,
+    "model": "z-ai/glm-5.4",
+    "provider_order": ["z-ai/fp8"],
+    "effort": "high",
+    "sampling": {"temperature": 0.0, "top_p": 1.0}
+  },
+  "muse-ember-1.1": {
+    "enabled": false,
+    "model": "meta/muse-ember-1.1",
+    "provider_order": ["meta"],
+    "effort": "high",
+    "max_tokens": 64000
+  },
+  "deepseek-v4.1-flash-1214": {
+    "enabled": false,
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "provider_order": ["inferact-vllm/openrouter"],
+    "effort": "high",
+    "sampling": {"temperature": 0.0, "top_p": 1.0}
+  },
+  "mistral-5-flash": {
+    "enabled": false,
+    "model": "mistralai/mistral-5-flash",
+    "provider_order": ["mistral/contributor"],
+    "effort": "high",
+    "max_tokens": 64000,
+    "sampling": {"seed": 7}
+  },
+  "mistral-5-nano": {
+    "enabled": false,
+    "model": "mistralai/mistral-5-nano",
+    "provider_order": ["mistral/contributor"],
+    "effort": "high",
+    "max_tokens": 64000,
+    "sampling": {"seed": 7}
   }
 }

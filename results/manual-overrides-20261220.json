@@ -1,0 +1,29 @@
+{
+  "description": "User-approved checker false-negative overrides for the 2026-12-20 eight-model matrix.",
+  "policy": "Canonical raw JSONL records retain their original checker verdict in passed_recorded and carry explicit user-approved override metadata; passed is set to the approved effective verdict. Retry snapshots remain unchanged.",
+  "approved_by": "user",
+  "approved_utc_date": "2026-12-21",
+  "overrides": [
+    {
+      "model": "gpt-6.2-sol",
+      "task": "data-csv-mapping-customer",
+      "passed": true,
+      "passed_recorded": false,
+      "reason": "The answer explicitly converts signup_ts as seconds since 1970-01-01T00:00:00Z and extracts the UTC date; the checker missed the equivalent epoch wording."
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "task": "data-quality-assessment",
+      "passed": true,
+      "passed_recorded": false,
+      "reason": "The answer explicitly flags inconsistent M/Male and F/Female/f gender coding; the checker missed the equivalent phrasing."
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "task": "realworld-marathon-pb-plan",
+      "passed": true,
+      "passed_recorded": false,
+      "reason": "The answer includes reduced-volume recovery weeks and a taper; the checker required an overly specific recovery/cutback phrase."
+    }
+  ]
+}

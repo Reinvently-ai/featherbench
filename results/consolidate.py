@@ -78,7 +78,8 @@ SOURCE_RUNS = [
     # applies. The run was completed in two segments (credit top-up mid-run);
     # results-20260901T221834Z.jsonl is the --rerun-errored consolidation that
     # supersedes results-20260901T215900Z.jsonl per rule 1.
-    ("results-20260901T221834Z.jsonl", "2026-09-01"),
+    # Full-coverage rubric backfill; supersedes the answer-only source above.
+    ("results-20260901T221834Z-rejudged.jsonl", "2026-09-01"),
     # deepseek-v4.1-flash, 1 trial x 28 tasks, rubric-on (fable-5), effort:high,
     # exact modal route. usage.cost matched the current Modal list rate
     # ($0.30 in / $1.20 out per 1M); no correction was needed. New model entry;
@@ -132,7 +133,8 @@ SOURCE_RUNS = [
     # cost_usd is recomputed from tokens at current pinned list rates: Beam
     # $0.40/$1.20, Muse Spark Open $1.25/$4.25, Muse Wonder $4/$20, Gemini 4
     # Argon $2/$10 per 1M tokens. The endpoint billed values were discounted.
-    ("results-20261105T140435Z.jsonl", "2026-11-05"),
+    # Full-coverage rubric backfill; supersedes the answer-only source above.
+    ("results-20261105T140435Z-rejudged.jsonl", "2026-11-05"),
     # Kimi K3.1 Pro, issue #104, 1 trial x 28 tasks. Model answers were run
     # with effort:max, max_tokens:64000 and the exact moonshotai/mxfp4 route;
     # fable-5 rubric judging was completed retroactively from the saved answers

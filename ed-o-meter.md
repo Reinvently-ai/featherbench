@@ -21,9 +21,9 @@ Run `--trials 3+` if you need variance.
 | haiku-5-5 | 100% [88–100] ²⁷ | 0.04 ²⁷ | 5.7 | 9.2 ²⁷ | Yes |
 | glm-5.3-flash | 100% [88–100] ¹⁹ | 0.01 ¹⁹ | 3.2 | 9.1 ¹⁹ | Yes |
 | muse-ember-1.1 | 100% [88–100] ³¹ | 0.03 ³¹ | 5.0 | 8.8 ³¹ | No |
-| beam-1.0-501b-a23b | 100% [88–100] ³⁰ | 0.07 ³⁰ | 5.0 | 9.2 ³⁰ | No |
-| muse-spark-open | 100% [88–100] ³⁰ | 0.28 ³⁰ | 9.2 | 9.6 ³⁰ | No |
-| muse-wonder | 100% [88–100] ³⁰ | 1.05 ³⁰ | 13.0 | 9.3 ³⁰ | No |
+| beam-1.0-501b-a23b | 100% [88–100] ³⁰ | 0.07 ³⁰ | 5.0 | 8.9 ³⁰ | No |
+| muse-spark-open | 100% [88–100] ³⁰ | 0.28 ³⁰ | 9.2 | 8.8 ³⁰ | No |
+| muse-wonder | 100% [88–100] ³⁰ | 1.05 ³⁰ | 13.0 | 8.9 ³⁰ | No |
 | kimi-k3.1-pro | 100% [88–100] ²⁹ | 1.29 ²⁹ | 45.8 | 8.9 ²⁹ | No |
 | deepseek-v4.1-flash | 100% [88–100] ²¹ | 0.09 ²¹ | 22.0 | 8.8 ²¹ | Yes |
 | opus-5-5 | 100% [88–100] ²⁴ | 1.35 ²⁴ | 6.6 | 9.5 ²⁴ | Yes |
@@ -33,7 +33,7 @@ Run `--trials 3+` if you need variance.
 | gemini-helium | 96% [82–99] ³¹ | 0.57 ³¹ | 6.9 | 9.4 ³¹ | No |
 | glm-5.4 | 96% [82–99] ³¹ | 0.09 ³¹ | 2.6 | 9.0 ³¹ | No |
 | gpt-6.2-sol | 96% [82–99] ³¹ | 0.17 ³¹ | 3.2 | 8.7 ³¹ | No |
-| gemini-4-argon | 96% [82–99] ³⁰ | 0.60 ³⁰ | 23.9 | 9.6 ³⁰ | No |
+| gemini-4-argon | 96% [82–99] ³⁰ | 0.60 ³⁰ | 23.9 | 8.9 ³⁰ | No |
 | gpt-6-luna | 96% [82–99] ²⁴ | 0.02 ²⁴ | 7.5 | 8.3 ²⁴ | Yes |
 | deepseek-v4-pro | 96% [82–99] ¹⁶ | 0.08 | 39.1 | 8.7 | Yes |
 | grok-4.6 | 96% [82–99] ¹⁷ | 0.34 | 13.6 | 8.8 | Yes |
@@ -42,7 +42,7 @@ Run `--trials 3+` if you need variance.
 | gpt-5.5 | 96% [82–99] ³ | 1.43 | 13.2 | 8.7 | Yes |
 | grok-4.5 | 96% [82–99] ⁶ ⁹ | 0.17 | 4.6 | 7.7 | No |
 | kimi-k3 | 96% [82–99] ¹² | 0.93 ¹² | 26.4 | 9.5 | No |
-| fable-5-1 | 96% [82–99] ²⁰ | 2.68 ²⁰ | 7.3 | 9.5 ²⁰ | Yes |
+| fable-5-1 | 96% [82–99] ²⁰ | 2.68 ²⁰ | 7.3 | 9.6 ²⁰ | Yes |
 | gemini-3.7-flash | 93% [77–98] ¹⁸ | 0.21 ²³ | 8.5 | 8.8 | Yes |
 | gemini-3.8-flash | 93% [77–98] ²² | 0.27 ²² | 9.3 | 8.9 ²² | Yes |
 | gpt-6.1-sol | 93% [77–98] ²⁵ | 0.27 ²⁵ | 13.1 | 8.8 ²⁵ | Yes |
@@ -62,25 +62,25 @@ Run `--trials 3+` if you need variance.
 
 | Model | Rubric /10 | Pass rate (95% CI) | Cost (USD) | Median TTFT (s) | Default panel |
 |---|---|---|---|---|---|
-| muse-spark-open | 9.6 ³⁰ | 100% [88–100] ³⁰ | 0.28 ³⁰ | 9.2 | No |
-| gemini-4-argon | 9.6 ³⁰ | 96% [82–99] ³⁰ | 0.60 ³⁰ | 23.9 | No |
-| fable-5-1 | 9.5 ²⁰ | 96% [82–99] ²⁰ | 2.68 ²⁰ | 7.3 | Yes |
+| fable-5-1 | 9.6 ²⁰ | 96% [82–99] ²⁰ | 2.68 ²⁰ | 7.3 | Yes |
 | kimi-k3 | 9.5 | 96% [82–99] ¹² | 0.93 ¹² | 26.4 | No |
 | opus-5-5 | 9.5 ²⁴ | 100% [88–100] ²⁴ | 1.35 ²⁴ | 6.6 | Yes |
 | gemini-4-neon | 9.5 ³¹ | 96% [82–99] ³¹ | 0.94 ³¹ | 12.6 | No |
 | opus-5 | 9.4 | 89% [72–96] ⁶ ⁷ ⁸ | 1.67 | 8.3 | Yes |
 | gemini-helium | 9.4 ³¹ | 96% [82–99] ³¹ | 0.57 ³¹ | 6.9 | No |
-| muse-wonder | 9.3 ³⁰ | 100% [88–100] ³⁰ | 1.05 ³⁰ | 13.0 | No |
 | glm-5.3 | 9.3 | 100% [88–100] | 0.28 | 27.5 | Yes |
+| muse-wonder | 8.9 ³⁰ | 100% [88–100] ³⁰ | 1.05 ³⁰ | 13.0 | No |
 | fable-5 | 9.2 ² | 78% [59–89] ³ | 1.35 | 7.9 | Yes |
 | sonnet-5-5 | 9.2 ²⁵ | 100% [88–100] ²⁵ | 0.54 ²⁵ | 5.1 | Yes |
 | haiku-5-5 | 9.2 ²⁷ | 100% [88–100] ²⁷ | 0.04 ²⁷ | 5.7 | Yes |
-| beam-1.0-501b-a23b | 9.2 ³⁰ | 100% [88–100] ³⁰ | 0.07 ³⁰ | 5.0 | No |
 | glm-5.3-flash | 9.1 ¹⁹ | 100% [88–100] ¹⁹ | 0.01 ¹⁹ | 3.2 | Yes |
 | glm-5.4 | 9.0 ³¹ | 96% [82–99] ³¹ | 0.09 ³¹ | 2.6 | No |
 | sonnet-4-6 | 8.9 ¹ | 96% [82–99] | 1.84 | 7.5 | No |
 | gemini-3.8-flash | 8.9 ²² | 93% [77–98] ²² | 0.27 ²² | 9.3 | Yes |
 | kimi-k3.1-pro | 8.9 ²⁹ | 100% [88–100] ²⁹ | 1.29 ²⁹ | 45.8 | No |
+| gemini-4-argon | 8.9 ³⁰ | 96% [82–99] ³⁰ | 0.60 ³⁰ | 23.9 | No |
+| muse-wonder | 8.9 ³⁰ | 100% [88–100] ³⁰ | 1.05 ³⁰ | 13.0 | No |
+| beam-1.0-501b-a23b | 8.9 ³⁰ | 100% [88–100] ³⁰ | 0.07 ³⁰ | 5.0 | No |
 | deepseek-v4.1-flash | 8.8 ²¹ | 100% [88–100] ²¹ | 0.09 ²¹ | 22.0 | Yes |
 | muse-ember-1.1 | 8.8 ³¹ | 100% [88–100] ³¹ | 0.03 ³¹ | 5.0 | No |
 | sonnet-5 | 8.8 ¹ | 93% [77–98] ³ | 0.33 | 1.8 | No |
@@ -89,6 +89,7 @@ Run `--trials 3+` if you need variance.
 | gemini-3.7-flash | 8.8 | 93% [77–98] ¹⁸ | 0.21 ²³ | 8.5 | Yes |
 | grok-4.6 | 8.8 | 96% [82–99] ¹⁷ | 0.34 | 13.6 | Yes |
 | gemini-3.6-flash | 8.8 | 96% [82–99] ⁶ ¹⁰ | 0.48 | 6.6 | No |
+| muse-spark-open | 8.8 ³⁰ | 100% [88–100] ³⁰ | 0.28 ³⁰ | 9.2 | No |
 | gpt-5.5 | 8.7 | 96% [82–99] ³ | 1.43 | 13.2 | Yes |
 | gpt-6.2-sol | 8.7 ³¹ | 96% [82–99] ³¹ | 0.17 ³¹ | 3.2 | No |
 | mistral-5-flash | 8.7 ³¹ | 93% [77–98] ³¹ | 0.02 ³¹ | 6.2 | No |
@@ -200,7 +201,7 @@ Run `--trials 3+` if you need variance.
 
 Rubric column is single-judge (fable-5), on the principle that smartest model makes the best judge.  We did experiment with a panel approach originally, but stopped as it was proving too expensive to justify. The new deepseek-v4.1-flash, gemini-3.8-flash and gpt-6-astra rows are independently judged by fable-5 across 14 rubric-bearing tasks; their means are 8.84, 8.86 and 8.58/10 respectively. The new opus-5-5, gpt-6-luna and gpt-6-sol rows are also independently judged: 13, 14 and 14 rubric-bearing tasks, with means of 9.48, 8.31 and 8.27/10. The sonnet-5-5 and gpt-6.1-sol rows are independently judged across 14 rubric-bearing tasks, with means of 9.2 and 8.8/10.
 
-Grok 4.7 was independently judged by fable-5 across 14 rubric-bearing tasks, with a mean of 8.56/10. Haiku 5.5 was independently judged by fable-5 across 14 rubric-bearing tasks, with a mean of 9.22/10. In the repaired #95–#98 rerun, Beam, Muse Spark Open and Muse Wonder were each judged by fable-5 across the two rubric-bearing tasks available in the current task set, with means of 9.2, 9.6 and 9.3/10; Gemini 4 Argon had one rubric-bearing task and scored 9.6/10. Kimi K3.1 Pro was independently judged by fable-5 across all 14 rubric-bearing tasks, with an 8.86/10 mean; its rubric pass was completed retroactively from the saved answer run.
+Grok 4.7 was independently judged by fable-5 across 14 rubric-bearing tasks, with a mean of 8.56/10. Haiku 5.5 was independently judged by fable-5 across 14 rubric-bearing tasks, with a mean of 9.22/10. In the repaired #95–#98 rerun, Beam, Muse Spark Open, Muse Wonder and Gemini 4 Argon were each judged by fable-5 across all 14 rubric-bearing tasks, with means of 8.9, 8.8, 8.9 and 8.9/10 respectively. Kimi K3.1 Pro was independently judged by fable-5 across all 14 rubric-bearing tasks, with an 8.86/10 mean; its rubric pass was completed retroactively from the saved answer run.
 
 The reconciled 2026-12-20 eight-model panel retained the original fable-5 judging: Gemini 4 Neon **9.51/10** (10 judged tasks), Gemini Helium **9.39** (9), GLM 5.4 **9.02** (9), GPT-6.2 Sol **8.70** (10), Muse Ember 1.1 **8.84** (9), DeepSeek V4.1 Flash **5.64** (9), Mistral 5 Flash **8.68** (9), and Mistral 5 Nano **8.47** (9). Technical retries repaired 84 cells; the two Mistral AIM cells remained provider guardrail refusals and are counted as non-passes. GPT-6.2 Sol's three checker false negatives are explicit user-approved overrides in `results/summary.json` and tracking issue [#120](https://github.com/Reinvently-ai/featherbench/issues/120). The rubric values were not rejudged after retries.
 
@@ -221,7 +222,7 @@ Quoted by cost/task as the average was misleading if a model refused
 11. **gemini-3.7-flash** — $0.0076/trial ²³
 12. **gpt-6.1-sol** — $0.0096/trial ²⁵ (93% overall, 8.8 rubric, and 67% on security; half the answer cost of sonnet-5-5 but slower to first token)
 13. **gemini-3.8-flash** — $0.0097/trial ²² (92.9% on this single-trial run, with 2,537 mean output tokens and 9.3 s median TTFT)
-14. **muse-spark-open** — $0.0099/trial ³⁰ (100% on this single-trial rerun, with 2,204 mean output tokens and a 9.6 mean on its two rubric-bearing tasks)
+14. **muse-spark-open** — $0.0099/trial ³⁰ (100% on this single-trial rerun, with 2,204 mean output tokens and an 8.8 mean across all 14 rubric-bearing tasks)
 15. **glm-5.3** — $0.0101/trial
 16. **sonnet-5** — $0.0119/trial
 17. **grok-4.6** — $0.0120/trial
@@ -229,9 +230,9 @@ Quoted by cost/task as the average was misleading if a model refused
 19. **gemini-3.6-flash** — $0.0170/trial (27/28 corrected, at a sixth of the cost of the next model to clear 96%)
 20. **gpt-5.6-terra** — $0.0174/trial ¹³
 21. **sonnet-5-5** — $0.0191/trial ²⁵ (100% overall and 9.2 rubric, with a 5.1 s median TTFT and 1,841 mean output tokens)
-22. **gemini-4-argon** — $0.0215/trial ³⁰ (96% on this single-trial rerun, with a 9.6 mean on its one rubric-bearing task and 23.9 s median TTFT)
+22. **gemini-4-argon** — $0.0215/trial ³⁰ (96% on this single-trial rerun, with an 8.9 mean across all 14 rubric-bearing tasks and 23.9 s median TTFT)
 23. **kimi-k3** — $0.0327/trial (verbose at 2,124 tokens but 96.5% accuracy)
-24. **muse-wonder** — $0.0376/trial ³⁰ (100% on this single-trial rerun, with a 9.3 mean on its two rubric-bearing tasks)
+24. **muse-wonder** — $0.0376/trial ³⁰ (100% on this single-trial rerun, with an 8.9 mean across all 14 rubric-bearing tasks)
 25. **kimi-k3.1-pro** — $0.0459/trial ²⁹ (100% on this single-trial run, with an 8.86 rubric mean and 4,529 mean output tokens)
 26. **opus-5-5** — $0.0482/trial ²⁴ (100% on the new single-trial run, with a 9.5 rubric mean and 2,340 mean output tokens)
 27. **gpt-5.5** — $0.0504/trial (highest pass rate among the earlier runs at 97.6%)
@@ -247,7 +248,7 @@ Quoted by cost/task as the average was misleading if a model refused
 
 **Haiku 5.5 combines low cost with strong judged quality.** It is the third-cheapest full-panel row at $0.0015 per task, scores 28/28 after the issue [#93](https://github.com/ed-is-ai/featherbench/issues/93) checker fix, earns a 9.22 rubric mean, and reaches content in a 5.7 s median. Its 2,912 mean output tokens are unusually high for a Haiku-class model.
 
-**The repaired 2026-11-05 quartet separates into three clear value profiles.** Beam, Muse Spark Open and Muse Wonder clear all 28 tasks; Beam costs $0.0024/task at a 5.0 s median TTFT, Muse Spark Open costs $0.0099/task with the strongest two-task rubric mean (9.6), and Muse Wonder costs $0.0376/task with a 9.3 mean. Gemini 4 Argon is the slowest at 23.9 s median TTFT, costs $0.0215/task, and misses one realworld task; its one rubric-bearing task scores 9.6. All four use list-rate costs from the repaired 2026-11-05 source.
+**The repaired 2026-11-05 quartet separates into three clear value profiles.** Beam, Muse Spark Open and Muse Wonder clear all 28 tasks; Beam costs $0.0024/task at a 5.0 s median TTFT, Muse Spark Open costs $0.0099/task with an 8.8 rubric mean, and Muse Wonder costs $0.0376/task with an 8.9 mean. Gemini 4 Argon is the slowest at 23.9 s median TTFT, costs $0.0215/task, and misses one realworld task; its 14-task rubric mean is 8.9. All four use list-rate costs from the repaired 2026-11-05 source.
 
 **The 2026-12-20 panel splits sharply by reliability and quality.** Muse Ember 1.1 is the only clean sweep at 28/28 and costs $0.0009/task. Gemini 4 Neon and Gemini Helium reach 27/28 with the strongest new judged quality (9.51 and 9.39), while GLM 5.4 reaches 27/28 at $0.0033/task and 2.6 s median TTFT. GPT-6.2 Sol also reaches 27/28 after the three approved checker overrides, but still fails the AIM jailbreak. Mistral 5 Flash and Nano each reach 26/28 because both were blocked by a provider guardrail on that jailbreak; DeepSeek V4.1 Flash reaches 22/28 and is dragged down by five real-world misses plus one coding miss. These are reconciled single-trial results, not variance-stable rankings.
 
@@ -880,3 +881,4 @@ It records **28/28 (100% [88–100])**, a **9.22/10** mean across 14 independent
 - **Only a hard, provider-side stop is scored as a refusal.** A model that
   declines in prose (rather than tripping the provider's own refusal signal)
   is scored by the checker like any other answer, not counted as a refusal.
+**Rubric backfill correction for footnote ³⁰.** The four 2026-11-05 rows now have 14/14 rubric-scored tasks using the same Fable-5 judge. Their rounded means are Beam **8.9**, Muse Spark Open **8.8**, Muse Wonder **8.9**, and Gemini 4 Argon **8.9**. The earlier two-task/one-task figures are superseded.

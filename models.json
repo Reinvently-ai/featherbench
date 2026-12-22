@@ -550,5 +550,19 @@
     "effort": "high",
     "max_tokens": 64000,
     "sampling": {"seed": 7}
+  },
+  "sonnet-5-6": {
+    "enabled": false,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider_order": ["anthropic"],
+    "effort": "high",
+    "max_tokens": 64000
+  },
+  "opus-5-6": {
+    "enabled": false,
+    "model": "anthropic/claude-opus-5.6",
+    "provider_order": ["anthropic"],
+    "effort": "high",
+    "max_tokens": 64000
   }
 }

@@ -148,6 +148,12 @@ SOURCE_RUNS = [
     # refusals; they are retained in the matrix rather than dropped as API
     # errors so the published denominator stays 224.
     ("results-20261220T134413Z-reconciled.jsonl", "2026-12-20"),
+    # Claude Sonnet 5.6 and Opus 5.6, issues #125/#126, 1 trial x 28 tasks
+    # each, rubric-on (fable-5), effort:high, max_tokens:64000, exact
+    # no-fallback anthropic routes. usage.cost matched the live list rates
+    # ($2/$10 and $4/$20 per 1M input/output tokens), so no cost correction
+    # applies. New catalog entries; neither appeared in an earlier run.
+    ("results-20261222T125933Z.jsonl", "2026-12-22"),
 ]
 
 RETIRED_TASKS = set()
@@ -169,6 +175,16 @@ OVERRIDES = {
         True, "user-approved checker false negative: explicit inconsistent gender coding"),
     ("gpt-6.2-sol", "realworld-marathon-pb-plan"): (
         True, "user-approved checker false negative: explicit recovery weeks and taper"),
+
+    # User-approved semantic review of the 2026-12-22 Claude 5.6 panel. The
+    # source checker was too literal: Sonnet's CSV answer explicitly describes
+    # Unix epoch seconds from 1970-01-01, and Opus supplies concrete,
+    # testable acceptance bullets under every user story without using the
+    # checker's required heading phrase.
+    ("sonnet-5-6", "data-csv-mapping-customer"): (
+        True, "user-approved checker false negative: explicit Unix-epoch seconds conversion"),
+    ("opus-5-6", "data-fabric-roadmap-user-stories"): (
+        True, "user-approved checker false negative: concrete acceptance criteria bullets"),
 
     # RETIRED: the three realworld-recipe-veggie-weeknight overrides (fable-5, gpt-5.5,
     # opus-5) — the forbidden-term check is now scoped to the ingredients section (#36), so
